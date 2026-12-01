@@ -72,7 +72,7 @@ The installer is configured for 64-bit Windows and allows the user to choose an 
 
 ## Android build
 
-The repository includes the Android project, but this README does not prescribe an Android build command. Use the build process and tooling appropriate to the Android project as currently maintained.
+Run the Powershell file named ``sign-apk.ps1``. It should output a signed APK at ``dist``, install said APK using whatever method is at your disposal
 
 ## License
 
